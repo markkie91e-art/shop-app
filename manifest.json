@@ -1,0 +1,16 @@
+{
+  "name": "ร้านโชห่วย",
+  "short_name": "ร้านโชห่วย",
+  "description": "บันทึกการขาย จัดการสต็อก และดูรายงานร้านโชห่วย",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5E6C8",
+  "theme_color": "#5C3D1E",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
